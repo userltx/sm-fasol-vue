@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+    --primary: rgb(33, 37, 41);
+    --green: rgb(140, 198, 63);
+    --purple: rgb(113, 73, 147);
+    --secondary: rgb(223, 223, 223);
+    --warning: #da0f41;
+    --orange: rgb(241, 138, 0);
+    --background: rgb(91, 73, 189);
+}
+html, body {
+    height: 100%;
+}
+.wrapper {
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 100%;
+}
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    color: var(--primary);
+}
+a {
+    text-decoration: none;
+}
+button, .btn {
+    background: var(--green);
+    color: var(--purple);
+    border-radius: 8px;
+    border: 0;
+    padding: 8px 12px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.2s;
+}
+button:hover, .btn:hover {
+    opacity: .8;
+}
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed
+}
+input,textarea {
+    border: 0;
+    border-radius: 12px;
+    padding: 10px 0px 10px 40px;
+    display: block;
+    width: 100%;
+    border: 1px solid var(--green);
+    box-sizing: border-box;
+}
+.error {
+    color: var(--warning);
+    font-size: 14px;
+    margin: 16px 0;
+}
+h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.discount {
+    font-weight: 500;
+    color: var(--green);
+}
+.price {
+    text-decoration: line-through;
+    color: var(--secondary);
+    text-decoration: line-through var(--orange);
+}
